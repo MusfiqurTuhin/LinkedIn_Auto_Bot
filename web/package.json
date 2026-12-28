@@ -15,7 +15,7 @@
     "downloadjs": "^1.4.7",
     "html-to-image": "^1.11.13",
     "html2canvas": "^1.4.1",
-    "jspdf": "^3.0.4",
+    "jspdf": "^4.2.1",
     "lucide-react": "^0.556.0",
     "modern-screenshot": "^4.6.7",
     "next": "16.4.5",
